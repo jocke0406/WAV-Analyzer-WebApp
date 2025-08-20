@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Visualiseur audio — Cercle respirant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="src/styles.css" />
+
+</head>
+
+<body>
+    <!-- Panneau de contrôle -->
+    <div id="ui">
+        <label class="file">
+            <input type="file" id="file" accept="audio/*">
+        </label>
+        <button id="btn">Démarrer</button>
+        <span id="state" class="hint">prêt</span>
+        <span class="hint sep">|</span>
+        <span class="hint">toggle : <kbd>clic</kbd> / <kbd>Espace</kbd></span>
+        <button id="analyze">Analyser (export JSON)</button>
+
+    </div>
+
+    <!-- Libs locales -->
+    <script src="libs/p5.js"></script>
+    <script src="libs/p5.sound.js"></script>
+    <!-- Ton app -->
+    <script src="src/app.js"></script>
+</body>
+
+</html>

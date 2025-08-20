@@ -1,0 +1,61 @@
+:root {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: #0b0d10;
+  color: #eaeaea;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell,
+    "Noto Sans", Arial, sans-serif;
+}
+
+/* Panneau UI */
+#ui {
+  position: fixed;
+  inset: 16px auto auto 16px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  z-index: 10;
+}
+#ui .hint {
+  opacity: 0.75;
+  font-size: 12px;
+}
+#ui .sep {
+  opacity: 0.35;
+}
+#ui kbd {
+  padding: 2px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+button:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+button:active {
+  transform: translateY(1px);
+}
